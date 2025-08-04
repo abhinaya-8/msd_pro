@@ -1,0 +1,54 @@
+.head {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    height: 100px;
+    padding: 0 30px;
+    background-color:rgb(202, 156, 99);
+    color: white;
+    box-sizing: border-box;
+    
+}
+#pic {
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+}
+
+#he {
+    font-size: 28px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#li {
+    display: flex;
+    gap: 20px;
+    
+}
+
+#li a {
+    color: white;
+    text-decoration: none;
+    font-size: larger;
+    
+}
+.search-container {
+  position: relative;
+  display: inline-block;
+}
+
+#search-box {
+  width: 200px;
+  padding: 8px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  outline: none;
+}

@@ -1,0 +1,42 @@
+.head {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    height: 100px;
+    padding: 0 30px;
+    background-color:rgb(202, 156, 99);
+    color: white;
+    box-sizing: border-box;
+    
+}
+#pic {
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+#li {
+    display: flex;
+    gap: 20px;
+}
+#li a{
+    color: antiquewhite;
+    font-size: larger;
+}
+
+.login-form {
+  max-width: 400px;
+  margin: 50px auto; 
+  padding: 30px;
+  background-color:lightcyan;
+  border-radius: 10px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  display: block;
+}
+
+h2{
+    text-align: center;
+}
+
+
